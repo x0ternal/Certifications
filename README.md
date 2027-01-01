@@ -1,4 +1,4 @@
-# Certifications & Training
+# Certifications
 <p align="center">
   <img src="/Things/Random thing/catmat.jpeg" width="180" alt="Cat-mat">
 </p>
@@ -14,5 +14,5 @@
 - Getting Started with Cisco Packet Tracer · Cisco, Oct 2026 · [view](/Things/Getting-Started-with-Cisco-Packet-Tracer.pdf)
 - Introduction to Cybersecurity · Cisco, May 2026 · [view](/Things/Introduction_to_Cybersecurity.pdf)
 
-## Event
+## Events
 - Advent of Cyber 2026 (24/24 labs) · TryHackMe · [view](/Things/)
