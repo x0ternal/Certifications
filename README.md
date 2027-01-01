@@ -1,6 +1,6 @@
 # Certifications & Training
 <p align="center">
-  <img src="assets/catbin.jpeg" width="120" alt="Reze">
+  <img src="assets/catbin.jpeg" width="120" alt="Cat-Bin">
 </p>
 
 ## Exams Passed
