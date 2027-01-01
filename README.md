@@ -1,4 +1,7 @@
 # Certifications & Training
+<p align="center">
+  <img src="assets/catbin.jpeg" width="120" alt="Reze">
+</p>
 
 ## Exams Passed
 - Junior Cybersecurity Analyst Career Path (86%) · Cisco, Dec 2026 · [view](/Things/Junior-Cybersecurity-Analyst-Career-Path-Exam.pdf)
