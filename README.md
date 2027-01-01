@@ -16,3 +16,6 @@
 
 ## Events
 - Advent of Cyber 2026 (24/24 labs) · TryHackMe · [view](/Things/)
+
+## Currently Learning
+- Web security
