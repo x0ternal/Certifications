@@ -1,6 +1,6 @@
 # Certifications & Training
 <p align="center">
-  <img src="assets/catbin.jpeg" width="120" alt="Cat-Bin">
+  <img src="/Things/Random things/catmat.jpeg" width="120" alt="Cat-mat">
 </p>
 
 ## Exams Passed
