@@ -19,3 +19,5 @@
 
 ## Currently Learning
 - Web security
+- AI Security
+- Reverse Engineering
